@@ -34,9 +34,17 @@ export const cartasSelladas: CartaSellada[] = [
   },
   {
     abre: "2026-12-07T00:00:00",
-    titulo: "10 meses",
-    saludo: "Mi cielo:",
-    parrafos: ["Escribe aquí la carta de los 10 meses."],
+    titulo: "Un año desde que empezamos a extrañarnos",
+    saludo: "Mi cielito hermosa esta cartica es para ti,",
+    parrafos: [
+      "Hoy cumplimos 10 meses mi amorcitooooo, 10 meses de ser el hombre más feliz del mundo a tu lado mi cielo, y no sé cómo lo haces pero cada mes que pasa te amo más que el anterior mi vida linda. Esta cartica te la quiero escribir recordando unos días muy especiales para mí, porque justo por estas fechas hace un año fue cuando empezamos a conocernos de verdad mi cielo, cuando todo apenas estaba empezando pero ya se sentía tan pero tan bonito.",
+      "Me acuerdo mucho de esos días mi amor, de cómo cada vez hablábamos más, de cómo cada día quería saber más y más de ti, de tus cositas, de lo que te gustaba, de cómo eras, y entre más te conocía más me encantabas mi cielo. Y me acuerdo que ya me estabas esperando mi vida, que estabas pendientica de mí y te preocupabas un poquito por mí, y aunque tú no lo sepas eso para mí significaba muchísimo mi amorcito, porque ahí sentí que una mujer tan linda como tú ya me estaba guardando un pedacito de su corazoncito, y yo me hacía el tranquilo pero por dentro no cabía de la felicidad.",
+      "Y después me tocó irme un mes a mi pueblo mi cielo, y ese mes fue eterno, te lo juro que fue el mes más largo de toda mi vida. Yo pensaba que iba a ser un mes normal pero no mi amor, todos los días te pensaba, todos los días quería devolverme, contaba los días para verte otra vez y cada mensajito tuyo era lo más lindo de mi día. Estaba allá lejos pero mi mente y mi corazón estaban todo el tiempo contigo mi vida.",
+      "Y fue justo en esa espera mi cielo que nos dimos cuenta de lo enamorados que estábamos, de cuánto nos extrañábamos y de que esto que sentíamos no era cualquier cosa, era algo muy grande y muy bonito. Yo creo que la distancia nos mostró lo que ya sentíamos, que ya no queríamos estar el uno sin el otro mi amor, y desde ahí supe que tú eras la mujer de mi vida. Por eso cuando por fin nos volvimos a ver fue la felicidad más grande del mundo mi cielo, sentí que todo volvía a estar en su lugar.",
+      "Y mírenos ahora mi amor, 10 meses después y yo te sigo extrañando igualito que ese mes cada ratico que no estoy contigo, porque tú eres mi casa, mi lugar seguro y mi persona favorita de todo el universo. Gracias por esperarme en ese entonces mi vida, gracias por preocuparte por mí desde el principio y por seguir haciéndolo todos los días, yo te prometo que siempre voy a estar para ti así como tú estuviste para mí, y que si algún día nos toca estar lejos otra vez ya sabemos que nada ni nadie nos separa, porque lo nuestro es para siempre.",
+      "Felices 10 meses mi cielito hermosa, mi niña preciosa, mi futura esposita, la mamá de nuestros hijos, te amo con todo mi corazón y quiero que esta cartica también se quede inmortalizada para ti, como cada recuerdo bonito que hemos hecho junticos y todos los que nos faltan por hacer, que son muchísimos.",
+      "Te amoooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+    ],
     firma: "Tu Esposo",
   },
   {
